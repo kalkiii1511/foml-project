@@ -1,6 +1,6 @@
 # Literature and source guide
 
-This folder records the sources behind the project and gives links for reading and citation. Papers are linked at their official pages. Full papers and datasets are not duplicated here.
+This folder records the sources behind the project and gives links for reading and citation. Publicly accessible paper PDFs are in [papers/](papers/), with source and relevance notes. Datasets are documented separately in [datasets/](../datasets/).
 
 ## Data and models used
 
