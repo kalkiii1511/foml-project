@@ -1,0 +1,8 @@
+torch>=2.2,<2.8
+transformers>=4.40,<5
+datasets>=2.18,<4
+huggingface-hub>=0.34,<1
+sentencepiece>=0.2
+sacrebleu>=2.4
+tqdm>=4.66
+pytest>=8.0

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+data/
+*.safetensors
+*.pt
+
+# Local evaluation outputs include full sentence predictions
+results/*.json
+.pytest_cache/

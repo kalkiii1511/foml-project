@@ -1,0 +1,20 @@
+{
+  "project_title": "Improving Neural Machine Translation Using Synthetic Parallel Data",
+  "language_pair": "English-Hindi",
+  "dataset": "cfilt/iitb-english-hindi",
+  "directions": {
+    "main_task": "en-hi",
+    "back_translation_generator": "hi-en"
+  },
+  "approaches": ["scratch_transformer", "pretrained_translation_model"],
+  "conditions": ["baseline_parallel_data", "parallel_plus_model_generated_pairs"],
+  "split_policy": "Keep the dataset-provided validation and test splits unchanged. Never use test references for training or synthetic generation.",
+  "metrics": ["SacreBLEU", "chrF"],
+  "synthetic_data": "Hindi-only sentences are translated to English by a hi-en model. Pair each generated English sentence with the original Hindi sentence and add pairs to the en-hi training set.",
+  "quality_checks": [
+    "remove empty output and exact duplicate pairs",
+    "record source and retained counts",
+    "review a sample of generated pairs",
+    "report the amount of synthetic data and all run settings"
+  ]
+}

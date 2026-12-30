@@ -1,0 +1,5 @@
+run,approach,condition,train_pairs,examples,BLEU,chrF
+scratch_baseline,Scratch Transformer,baseline,4968,2507,0.01128386107307486,6.920198310146766
+scratch_augmented,Scratch Transformer,synthetic augmented,5967,2507,0.006921307956032848,5.922630369926091
+pretrained_baseline,Pretrained translation model,baseline,4968,2507,5.7697744458502065,25.888068320171833
+pretrained_augmented,Pretrained translation model,synthetic augmented,5967,2507,5.5987407456267375,26.170691044505613
