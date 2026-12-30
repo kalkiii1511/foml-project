@@ -4,11 +4,11 @@
 
 The IITB scratch Transformer scored BLEU 2.258 and chrF 20.45 on 2,507 official test examples. After one epoch of fine-tuning on 1,000,000 NNEngine synthetic pairs, it scored BLEU 0.073 and chrF 13.91. The synthetic corpus contains repeated templates and numeric markers. The result is a before/after comparison with one seed and no additional-epoch IITB-only control.
 
-Read the [final report](results/final_project_report.md) and [metric summaries](results/metrics/summary.json). The pretrained comparison is a small pilot. The Hinglish baseline is also reported as a supplemental experiment.
+Read the [final report](results/final_project_report.md), [metric summaries](results/metrics/summary.json), and [dataset files and sources](datasets/README.md). The pretrained comparison is a small pilot. The Hinglish baseline is also reported as a supplemental experiment.
 
 ## Reproducing the fine-tuning run
 
-Prepare the IITB checkpoint using the scratch scaling instructions below. Obtain the NNEngine training subset with the preparation script and run
+Prepare the IITB checkpoint using the scratch scaling instructions below. Extract the bundled NNEngine subset using the dataset README, or obtain it with the preparation script, then run
 
 ```bash
 python -m src.prepare_nnengine --output data/nnengine_synthetic_train_1m.jsonl --count 1000000
